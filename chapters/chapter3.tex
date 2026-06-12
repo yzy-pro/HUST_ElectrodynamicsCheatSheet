@@ -1,0 +1,55 @@
+\section{静电场}
+\subsection{静电场的泊松方程与边值条件}
+%静电场的泊松方程：
+\begin{align*}
+&\nabla^2 \phi=-\frac{\rho}{\varepsilon}
+\end{align*}
+%边值条件：
+\begin{align*}
+&\phi_{1} = \phi_{2} 
+\\
+&\varepsilon_{1} \frac{\partial \phi_{1}}{\partial n} - \varepsilon_{2} \frac{\partial \phi_{2}}{\partial n} = \sigma
+\\
+&\textbf{导体边界条件：}
+\\
+&\phi = \text{常数}
+\\
+& \varepsilon \frac{\partial \phi}{\partial n} = - \sigma
+\\
+&\textbf{电荷只存在于导体表面}
+\\
+&\textbf{导体内部无电场}
+\\
+&\textbf{导体表面为等势面}
+\end{align*}
+
+\subsection{分离变量法求解Laplace方程}
+%分离变量法求解Laplace方程的步骤：
+\begin{align*}
+&\textbf{球坐标系：}
+\\
+&\varphi(R, \theta, \phi) = \sum_{l=0}^{\infty} \sum_{m=-l}^{l} \left( A_{lm} R^l + \frac{B_{lm}}{R^{l+1}} \right) 
+\\
+&P_l^m(\cos \theta) e^{im\phi}
+\\
+&\textbf{与$\phi$无关时：}
+\\
+&\varphi(R, \theta) = \sum_{l=0}^{\infty} \left( A_{l} R^l + \frac{B_{l}}{R^{l+1}} \right) P_{l}(\cos \theta)
+\\
+&\textbf{与$\theta,\phi$无关时：}
+\\
+&\varphi(R) = A  + \frac{B}{R}
+\\
+&P_l(\cos \theta) = \frac{1}{2^l l!} \frac{d^l}{d(\cos \theta)^l} (\cos^2 \theta - 1)^l
+\end{align*}
+
+\subsection{电多极矩}
+\begin{align*}
+&\varphi^{(0)} = \frac{1}{4 \pi \varepsilon} \frac{Q}{R}
+\\
+&\rho^{(0)} = Q \delta(\mathbf r)
+\\
+&\varphi^{(1)} = \frac{1}{4 \pi \varepsilon} \frac{\mathbf p \cdot \mathbf e_R}{R^2}
+\\
+&\rho^{(1)} = -\mathbf p \cdot \nabla \delta(\mathbf r)
+\end{align*}

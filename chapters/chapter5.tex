@@ -1,0 +1,85 @@
+\section{电磁波的辐射}
+\subsection{矢势与标势}
+%矢势与标势的定义：
+\begin{align*}
+&\textbf{矢势与标势的定义：}
+\\
+&\mathbf B=\nabla \times \mathbf A
+\\
+&\mathbf E=-\nabla \phi-\frac{\partial \mathbf A}{\partial t}
+\end{align*}
+
+%洛伦兹规范：
+\begin{align*}
+&\textbf{洛伦兹规范：}
+\\
+&\nabla \cdot \mathbf A + \mu \varepsilon \frac{\partial \phi}{\partial t}=0
+\end{align*}
+%矢势与标势的波动方程：
+\begin{align*}
+&\textbf{矢势与标势的波动方程：}
+\\
+&\nabla^2 \mathbf A - \mu \varepsilon \frac{\partial    ^2 \mathbf A}{\partial t^2}=-\mu \mathbf J
+\\
+&\nabla^2 \phi - \mu \varepsilon \frac{\partial ^2 \phi}{\partial t^2}=-\frac{\rho}{\varepsilon}
+\end{align*}
+
+\subsection{推迟势}
+%推迟势的定义：
+\begin{align*}
+&\textbf{推迟势的定义：}
+\\
+&R=|\mathbf r-\mathbf r^{\prime}|,\quad t_R=t-\frac{R}{v}
+\\
+&\mathbf A(\mathbf r, t)=\frac{\mu}{4 \pi} \int \frac{\mathbf J(\mathbf r^{\prime}, t_R)}{R} d V^{\prime}
+\\
+&\phi(\mathbf r, t)=\frac{1}{4 \pi \varepsilon} \int \frac{\rho(\mathbf r^{\prime}, t_R)}{R} d V^{\prime}
+\end{align*}
+
+\subsection{电偶极辐射}
+%电偶极辐射的矢势与标势：
+\begin{align*}
+&\textbf{电偶极辐射的矢势与标势：}
+\\
+&\mathbf p = \int \mathbf r^{\prime} \rho\left(\mathbf r^{\prime}, t\right) d V^{\prime}
+\\
+&\mathbf A(\mathbf R, t) = \frac{\mu_0}{4 \pi} \frac{e^{ik_{0}R}}{R} \dot{\mathbf p}(t)
+\\
+&\nabla \rightarrow ik_{0} \mathbf e_{R}
+\\
+&\frac{\partial}{\partial t} \rightarrow -i \omega
+\\
+&\mathbf B(\mathbf R, t) = \nabla \times \mathbf A = \frac{\mu_{0}}{4 \pi c} \frac{e^{ik_{0}R}}{R} \ddot {\mathbf p}(t) \times \mathbf e_{R}
+\\
+&\mathbf E(\mathbf R,t)
+=
+\frac{\mu_0}{4\pi}
+\frac{e^{ik_0R}}{R}
+\left[
+\ddot{\mathbf p}(t)\times \mathbf e_R
+\right]
+\times \mathbf e_R
+\end{align*}
+\begin{align*}
+&\textbf{假设：}\mathbf p(t) = p(t) \mathbf e_{z} 
+\\
+&\mathbf B(\mathbf R, t) = \frac{\mu_{0}}{4 \pi c} \frac{e^{ik_{0}R}}{R} \ddot p(t) \sin \theta \mathbf e_{\varphi}
+\\
+&\mathbf E(\mathbf R,t)
+=
+\frac{\mu_{0}}{4\pi}
+\frac{e^{ik_0R}}{R}
+\ddot p(t)
+\sin \theta
+\mathbf e_{\theta}
+\\
+&\mathbf s = \mathbf E \times \mathbf H
+\\
+&=\frac{\mu_{0}}{c} \left(\frac{\omega^2 p_0 \sin \theta}{4 \pi R}\right)^2 \cos^2(k_0R - \omega t) \mathbf e_R
+\\
+&\left\langle \mathbf s \right\rangle
+=
+\frac{\mu_0 \omega^4 p_0^2}{32\pi^2 c R^2}
+\sin^2\theta
+\mathbf e_R
+\end{align*}

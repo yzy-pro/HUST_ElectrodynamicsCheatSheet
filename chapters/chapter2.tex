@@ -1,0 +1,57 @@
+\section{电磁场的普遍规律}
+\subsection{麦克斯韦方程组}
+%麦克斯韦方程组的微分形式：
+\begin{align*}
+&\nabla \cdot \mathbf{D} = \rho
+\\
+&\nabla \cdot \mathbf{B} = 0
+\\
+&\nabla \times \mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t}
+\\
+&\nabla \times \mathbf{H} = \mathbf{J} + \frac{\partial \mathbf{D}}{\partial t}
+\end{align*}
+\subsection{介质的极化}
+\begin{align*}
+&\mathbf{P} = \varepsilon_0 \chi_e \mathbf{E}
+\\
+&\mathbf{D} = \varepsilon_0 \mathbf{E} + \mathbf{P} = \varepsilon \mathbf{E}
+\\
+&\rho_p = -\nabla \cdot \mathbf{P}
+\\
+&\sigma_p = -\mathbf e_{12} \cdot (\mathbf{P_{2}} - \mathbf{P_1})
+\end{align*}
+
+\subsection{介质的磁化}
+\begin{align*}
+&\mathbf{M} = \chi_m \mathbf{H}
+\\
+&\mathbf{B} = \mu_0 (\mathbf{H} + \mathbf{M}) = \mu \mathbf{H}
+\\
+&\mathbf{J_m} = \nabla \times \mathbf{M}
+\\
+&\boldsymbol{\alpha}_m = \mathbf e_{12} \times (\mathbf{M_{2}} - \mathbf{M_1})
+\end{align*}
+
+\subsection{电磁场的边值关系}
+\begin{align*}
+&\mathbf e_{12} \cdot (\mathbf{D_2} - \mathbf{D_1}) = \sigma_f
+\\
+&\mathbf e_{12} \cdot (\mathbf{B_2} - \mathbf{B_1}) = 0
+\\
+&\mathbf e_{12} \times (\mathbf{E_2} - \mathbf{E_1}) = 0
+\\
+&\mathbf e_{12} \times (\mathbf{H_2} - \mathbf{H_1}) = \mathbf{K_f}
+\end{align*}
+
+\subsection{电磁场的能量和能流}
+\begin{align*}
+&\nabla \cdot \mathbf{S} + \frac{\partial u}{\partial t} + \mathbf{f} \cdot \mathbf{v} = 0
+\\
+&\mathbf{S} = \mathbf{E} \times \mathbf{H}
+\\
+&u = \frac{1}{2} (\mathbf{E} \cdot \mathbf{D} + \mathbf{B} \cdot \mathbf{H})
+\\
+&\mathbf{f} = \rho \mathbf{E} + \mathbf{J} \times \mathbf{B}
+\\
+&\mathbf{f} \cdot \mathbf{v} = \mathbf{J} \cdot \mathbf{E}
+\end{align*}

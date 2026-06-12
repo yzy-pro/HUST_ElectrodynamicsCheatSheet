@@ -1,0 +1,42 @@
+\documentclass{article}
+\usepackage[fleqn]{amsmath}
+\setlength{\mathindent}{0pt}
+\usepackage{amssymb}
+\allowdisplaybreaks
+\usepackage{multicol}
+\usepackage{geometry}
+\usepackage{ctex}
+\usepackage{graphicx}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\titlespacing*{\section}{0pt}{0pt}{0pt}
+\titlespacing*{\subsection}{0pt}{-4pt}{-12pt}
+\titleformat*{\section}{\small\bfseries}
+\titleformat*{\subsection}{\footnotesize\bfseries}
+\AtBeginDocument{
+    \small
+    \setlength{\abovedisplayskip}{0pt}
+    \setlength{\belowdisplayskip}{0pt}
+    \setlength{\abovedisplayshortskip}{0pt}
+    \setlength{\belowdisplayshortskip}{0pt}
+}
+\usepackage{hyperref}
+\usepackage{tikz}
+\geometry{a4paper, landscape, margin=1cm}
+
+\title{电动力学核心公式汇总}
+\author{}
+\date{}
+
+\begin{document}
+\begin{multicols*}{4}
+
+\input{chapters/chapter1}
+\input{chapters/chapter2}
+\input{chapters/chapter3}
+\input{chapters/chapter4}
+\input{chapters/chapter5}
+\end{multicols*}
+\end{document}

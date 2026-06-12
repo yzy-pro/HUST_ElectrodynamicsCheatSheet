@@ -1,0 +1,62 @@
+\section{数学准备}
+\subsection{矢量的基本运算}
+\begin{align*}
+&\mathbf{A} \times (\mathbf{B} \times \mathbf{C}) = \mathbf{B} (\mathbf{A} \cdot \mathbf{C}) - \mathbf{C} (\mathbf{A} \cdot \mathbf{B})
+\end{align*}
+
+\subsection{矢量的微分运算}
+\begin{align*}
+&\nabla \cdot (\nabla \times \mathbf{A}) = 0
+\\
+&\nabla \times (\nabla \phi) = 0
+\\
+&\nabla (\phi \varphi) = \phi \nabla \varphi + \varphi \nabla \phi
+\\
+&\nabla \cdot (\phi \mathbf{A}) = \phi (\nabla \cdot \mathbf{A}) + \mathbf{A} \cdot (\nabla \phi)
+\\
+&\nabla \times (\phi \mathbf{A}) = \phi (\nabla \times \mathbf{A}) + (\nabla \phi) \times \mathbf{A}
+\end{align*}
+\begin{align*}
+&\nabla \cdot (\mathbf{A} \times \mathbf{B}) = \mathbf{B} \cdot (\nabla \times \mathbf{A}) - \mathbf{A} \cdot (\nabla \times \mathbf{B})
+\\
+&\nabla \times (\mathbf{A} \times \mathbf{B}) = \mathbf{A} (\nabla \cdot \mathbf{B}) - \mathbf{B} (\nabla \cdot \mathbf{A})
+\\
+&+ (\mathbf{B} \cdot \nabla) \mathbf{A} - (\mathbf{A} \cdot \nabla) \mathbf{B}
+\\
+&\nabla (\mathbf{A} \cdot \mathbf{B}) = \mathbf{A} \times (\nabla \times \mathbf{B}) + \mathbf{B} \times (\nabla \times \mathbf{A}) 
+\\
+&+ (\mathbf{A} \cdot \nabla) \mathbf{B} + (\mathbf{B} \cdot \nabla) \mathbf{A}
+\\
+&\nabla \cdot (\nabla \phi) = \nabla^2 \phi
+\\
+&\nabla \times (\nabla \times \mathbf{A}) = \nabla (\nabla \cdot \mathbf{A}) - \nabla^2 \mathbf{A}
+\end{align*}
+\subsection{矢量的积分运算}
+\begin{align*}
+&\int_S (\nabla \times \mathbf{A}) \cdot d\mathbf{S} = \oint_C \mathbf{A} \cdot d\mathbf{l}
+\\
+&\int_V (\nabla \cdot \mathbf{A}) dV = \oint_S \mathbf{A} \cdot d\mathbf{S}
+\end{align*}
+
+\subsection{坐标变换}
+\begin{align*}
+&\mathbf{e_x} = \sin \theta \cos \phi \mathbf{e_R} + \cos \theta \cos \phi \mathbf{e_\theta} - \sin \phi \mathbf{e_\phi}
+\\
+&\mathbf{e_y} = \sin \theta \sin \phi \mathbf{e_R} + \cos \theta \sin \phi \mathbf{e_\theta} + \cos \phi \mathbf{e_\phi}
+\\&\mathbf{e_z} = \cos \theta \mathbf{e_R} - \sin \theta \mathbf{e_\theta}
+\end{align*}
+
+\begin{align*}
+%球坐标系下的梯度、散度和旋度：
+&\nabla \phi = \frac{\partial \phi}{\partial r} \mathbf{e_r} + \frac{1}{r} \frac{\partial \phi}{\partial \theta} \mathbf{e_\theta} + \frac{1}{r \sin \theta} \frac{\partial \phi}{\partial \phi} \mathbf{e_\phi}
+\\
+&\nabla \cdot \mathbf{A} = \frac{1}{r^2} \frac{\partial}{\partial r} (r^2 A_r) + \frac{1}{r \sin \theta} \frac{\partial}{\partial \theta} (A_\theta \sin \theta) 
+\\
+&+ \frac{1}{r \sin \theta} \frac{\partial A_\phi}{\partial \phi}
+\\
+&\nabla \times \mathbf{A} = \frac{1}{r \sin \theta} \left( \frac{\partial}{\partial \theta} (A_\phi \sin \theta) - \frac{\partial A_\theta}{\partial \phi} \right) \mathbf{e_r} 
+\\
+&+ \frac{1}{r} \left( \frac{1}{\sin \theta} \frac{\partial A_r}{\partial \phi} - \frac{\partial}{\partial r} (r A_\phi) \right) \mathbf{e_\theta} 
+\\
+&+ \frac{1}{r} \left( \frac{\partial}{\partial r} (r A_\theta) - \frac{\partial A_r}{\partial \theta} \right) \mathbf{e_\phi}
+\end{align*}
